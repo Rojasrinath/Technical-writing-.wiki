@@ -32,7 +32,21 @@ The Rubik cube icon displays all the modules in alphabetical order. You can navi
 
 ![Figure 2 Modules in Alphabetical Order](https://github.com/Rojasrinath/Technical-writing-/blob/main/Figure%202%20Modules%20in%20Alphabetical%20Order.jpg)
 
-### Sites
+## ### Sites
 Site means a physical location which may include site access details, site owner information, and so on. The Site view consists the list of all sites for the project. 
+
+![Figure 3 Sites](https://github.com/Rojasrinath/Technical-writing-/blob/main/Figure%203%20Sites.jpg)
+
+### Sites Tab
+When you click Sites, the screen displays the following list of options:
+* **Site Name**: This field displays the name of the site.
+* **Site Type**: This field displays the type of the site.
+* **Customer Site Id**: This field displays the customer given ID of the site 
+* * Site Reference Id: This field displays the NDPd system generated ID for the site 
+* **Customer**: This field displays the name of the Customer 
+* **Modified by**: This field displays the name of the last person who modified the data of the site 
+* **ZI Partner**: This field displays the associated ZI Partner to the site.
+* **Actions Column**: This column enables you to click the three dots to select the possible actions listed for the site.
+
 
 
