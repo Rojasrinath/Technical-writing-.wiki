@@ -27,6 +27,7 @@ When you access NDPd application on the home screen you see the Rubik cube icon,
 ![Figure 1 Rubik Cube](https://github.com/Rojasrinath/Technical-writing-/blob/main/Figure%201%20Rubik%20Cube.jpg)
 
 The Rubik cube icon displays all the modules in alphabetical order. You can navigate to the specific module and choose to select the modules.
+![Figure 2 Modules in Alphabetical Order](https://github.com/Rojasrinath/Technical-writing-/blob/main/Figure%202%20Modules%20in%20Alphabetical%20Order.jpg)
 
 
 
